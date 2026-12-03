@@ -1,0 +1,25 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="minerPrismCyan" x1="32" y1="6" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#E0F2FE" />
+      <stop offset="45%" stopColor="#38BDF8" />
+      <stop offset="100%" stopColor="#0284C7" />
+    </linearGradient>
+    <linearGradient id="minerStrataAmber" x1="10" y1="30" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#FDE68A" />
+      <stop offset="45%" stopColor="#F59E0B" />
+      <stop offset="100%" stopColor="#B45309" />
+    </linearGradient>
+    <linearGradient id="minerBgHex" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#0F172A" />
+      <stop offset="100%" stopColor="#020617" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#minerBgHex)" stroke="#1E293B" stroke-width="2" />
+  <polygon points="32,8 12,30 32,37 52,30" fill="url(#minerPrismCyan)" fill-opacity="0.25" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="32,8 23,30 32,37 41,30" fill="url(#minerPrismCyan)" fill-opacity="0.85" stroke="#E0F2FE" stroke-width="1.4" stroke-linejoin="round" />
+  <line x1="32" y1="8" x2="32" y2="37" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M12 34 L32 45 L52 34 L52 39 L32 50 L12 39 Z" fill="url(#minerStrataAmber)" />
+  <path d="M12 43 L32 54 L52 43 L52 47.5 L32 59 L12 47.5 Z" fill="url(#minerStrataAmber)" opacity="0.9" />
+  <polyline points="12,30 32,8 52,30" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
